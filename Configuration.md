@@ -38,11 +38,11 @@ Your command prompt will look like: `(pollen:config) `
 
 This is the pollen config shell, which means you're in config mode. There are some options here that are not available elsewhere, such as reconfiguring your API details and/or displays stats about TheHive. From this shell, you have the following options:
 
-### reconfigure
+### `reconfigure`
 
 The `reconfigure` option will allow you to re-enter your server and API details for TheHive. You should only be using this command if you need to change TheHive instances, user accounts, or the server details have changed. I wouldn't imagine you're rotating through these frequently.
 
-### stats
+### `stats`
 
 The `stats` command will display basic information about TheHive that you have configured for the script. Output includes your current server and API details, as well as high-level case counts. Here's an example:
 
@@ -54,6 +54,6 @@ Case Stats:
 	12 Closed Cases
 ```
 
-### status
+### `status`
 
 The `status` command will display the same output as stats. I found the typos too annoying :)
