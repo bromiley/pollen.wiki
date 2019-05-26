@@ -38,7 +38,24 @@ Your command prompt will look like: `(pollen:config) `
 
 This is the pollen config shell, which means you're in config mode. There are some options here that are not available elsewhere, such as reconfiguring your API details and/or displays stats about TheHive. From this shell, you have the following options:
 
-### `reconfigure`
+### `cmdline`
+
+The `cmdline` option allows you to pre-configure a case and task (so, essentially a task) for quick log writes. Presented in version 1.1, the `-l, --log` and `-lf, --logfile` options allow you to push task logs and accompanying files _directly_ from the command line without the need for entering the pollen shell. This command helps the analyst select and store the necessary case and task details.
+
+### `color`
+
+The `color` option allows you to set custom colors for your pollen shell! Note that there is an option for two colors; one is called the shell color, the second is called the item color. These colors allow for some personalization as well as quick visual recognition of the pollen shell, in case you have multiple tabs open.
+
+When you run `color`, you'll be provided a list of applicable colors and asked to choose to. Select option '8' to revert to the terminal default on either. Once your colors are chosen, the script will restart itself and load the new options. The color scheme is as follows:
+
+`<color1>(pollen) <color2>case: <color1>case_name <color2>task: <color1>task_name` 
+
+Here's a sample screen using yellow as the shell color, and magenta as the item color:
+
+![Sample terminal colors](https://github.com/bromiley/pollen/blob/master/files/sample_colors.png)
+
+
+### `setserver`
 
 The `reconfigure` option will allow you to re-enter your server and API details for TheHive. You should only be using this command if you need to change TheHive instances, user accounts, or the server details have changed. I wouldn't imagine you're rotating through these frequently.
 
